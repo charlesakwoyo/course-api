@@ -25,3 +25,5 @@ Unit tests for service methods.
 bash
 git clone 
 cd course-api
+npm install
+npm run start:dev
